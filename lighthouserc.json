@@ -11,7 +11,8 @@
         "http://localhost/work/karpenter-autoscaling/index.html",
         "http://localhost/work/jarvis-slack-ops/index.html",
         "http://localhost/work/sendmail-ses-cli/index.html",
-        "http://localhost/work/scaling-on-sessions/index.html"
+        "http://localhost/work/scaling-on-sessions/index.html",
+        "http://localhost/work/gitops-platform/index.html"
       ],
       "numberOfRuns": 3,
       "settings": {
