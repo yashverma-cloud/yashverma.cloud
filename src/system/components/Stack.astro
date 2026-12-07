@@ -57,6 +57,18 @@ const stack = [
     name: 'Networking',
     did: 'VPC design, subnetting and routing, NAT and internet gateways, load balancing and WAF, multi-AZ across staging and production.',
   },
+  {
+    name: 'Argo CD and GitOps',
+    did: 'In a personal project on a local kind cluster, Git is the only way in: an app of apps deploys dev and prod from one base. Every merged change reaches dev on its own; prod syncs only when a person asks.',
+  },
+  {
+    name: 'Kyverno, Conftest and Checkov',
+    did: 'Policy as code in the same kind-cluster project. Conftest, Checkov and the Kyverno test runner check every pull request in CI; the same five rules run as Kyverno admission policies, refusing a bad workload in prod and warning in dev.',
+  },
+  {
+    name: 'Argo Rollouts',
+    did: 'Progressive delivery in that kind-cluster project: prod ships as a canary — 20, then 50, then 100 percent — with an automatic check between steps. In the demo, a bad release was aborted after 31 seconds while the previous version kept serving.',
+  },
 ];
 ---
 
