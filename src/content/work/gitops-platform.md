@@ -21,7 +21,9 @@ and the stop has to be automatic.
 ## What I did
 
 I built this as a personal project on a local kind cluster, with no cloud account and no
-cost, to see how far Git, policy and automatic checks can carry a change.
+cost, to see how far Git, policy and automatic checks can carry a change. The code and the
+recorded demos are public:
+[github.com/yashverma-cloud/gitops-platform](https://github.com/yashverma-cloud/gitops-platform).
 
 Git is the only way in. Argo CD installs everything else from the repo through an app of
 apps, so adding an environment is a pull request. dev follows every merged change on its own;
