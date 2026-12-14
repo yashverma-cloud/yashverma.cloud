@@ -23,7 +23,7 @@ updates:
       # @astrojs/check supports TypeScript 5 and 6 only. Remove once it supports 7.
       - dependency-name: 'typescript'
         update-types: ['version-update:semver-major']
-      # satori renders the OG images; 0.63 bands the sky gradients. Patches only; retest before lifting.
+      # satori renders the OG images and a 0.x minor can change them. Patches only; pixel-diff the OG images before a minor.
       - dependency-name: 'satori'
         update-types: ['version-update:semver-major', 'version-update:semver-minor']
 
