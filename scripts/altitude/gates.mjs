@@ -31,6 +31,7 @@ const PAGES = [
   '/work/sendmail-ses-cli/',
   '/work/scaling-on-sessions/',
   '/work/gitops-platform/',
+  '/work/slo-as-code/',
   '/404.html',
 ];
 const PHONE = { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true };
