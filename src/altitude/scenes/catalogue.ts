@@ -45,6 +45,7 @@ export const VIEWS = {
   'sendmail-ses-cli': orbit([-28, 6, 0], 330),
   'scaling-on-sessions': orbit([-10, 12, 0], 330),
   'gitops-platform': orbit([0, 6, 0], 370),
+  'slo-as-code': orbit([0, 6, 0], 370),
 } satisfies Record<string, SceneView>;
 
 /** A case study's three reading sections, in the order they appear: Problem, What I did, Result. */
@@ -117,6 +118,12 @@ export const STATES = {
     approach: { t: [1.6, 4.05], back: 0.96 },
     result: { t: [4.05, 6.0], back: 1 },
   },
+  // A burst pages through the threshold, a slow burn goes by; the SLO in Git, Sloth, the burn-rate alerts; no page, a ticket, a page.
+  'slo-as-code': {
+    problem: { t: [0.8, 1.6], back: 0.92 },
+    approach: { t: [1.6, 4.05], back: 0.96 },
+    result: { t: [4.05, 6.0], back: 1 },
+  },
 } satisfies Record<string, Record<StateKey, ReadingState>>;
 
 const alt = (slug: string) => FEATURED.find((f) => f.slug === slug)?.alt ?? '';
@@ -141,6 +148,10 @@ export const SCENES = {
   'gitops-platform': {
     alt: 'Git and Argo CD beside a cluster with dev and prod lanes; a hand change past Git turns a dev pod amber until Argo CD puts it back; a bad manifest fails at CI; a good change passes CI and Kyverno to dev on its own and to prod on a sync; a canary pod that is healthy but serving errors is aborted while the old version keeps serving.',
     load: () => import('./gitops') as Promise<SceneModule>,
+  },
+  'slo-as-code': {
+    alt: 'A service under steady load reports to Prometheus; a burst of failed requests, in amber, pages through a threshold alert while a slow burn goes by with no alert; an SLO in Git becomes rules through Sloth, checked by CI; burn-rate alerts over two windows sit through the burst, send the slow burn to a ticket and page on a slowdown that the p99 threshold misses.',
+    load: () => import('./slo') as Promise<SceneModule>,
   },
 } as const;
 
