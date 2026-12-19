@@ -198,7 +198,8 @@
 
 [data-mode='live'] .flight {
   position: relative;
-  height: calc(var(--flight-screens) * 100svh);
+  /* --flight-extra: the scroll that plates taller than the screen need (src/altitude/home.ts). */
+  height: calc(var(--flight-screens) * 100svh + var(--flight-extra, 0px));
 }
 
 [data-mode='live'] .plate {
@@ -265,7 +266,7 @@
 /* Between the layers: the proof, as sentences with their numbers. */
 .between-copy {
   align-content: start;
-  padding-top: calc(var(--nav-h) + var(--space-2xl));
+  padding-block: calc(var(--nav-h) + var(--space-2xl)) var(--space-xl);
 }
 
 .proof {
