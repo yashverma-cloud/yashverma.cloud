@@ -21,8 +21,6 @@ the failure it is meant to catch and to stay quiet for the rest.
 
 I built this as a personal project on a local kind cluster, with no cloud account and no
 cost, to see whether alerts written from SLOs page for the failures that matter and only those.
-The code and the recorded runs are public:
-[github.com/yashverma-cloud/slo-as-code](https://github.com/yashverma-cloud/slo-as-code).
 
 A small Python service, instrumented with OpenTelemetry, runs under steady load with the
 OpenTelemetry Collector, Prometheus, Alertmanager and Grafana, and its error rate and latency
