@@ -22,7 +22,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: '>=22.24.0 <23'
           check-latest: true
 
       # Cloudflare's bot protection injects an inline script that the CSP blocks, so Lighthouse's
