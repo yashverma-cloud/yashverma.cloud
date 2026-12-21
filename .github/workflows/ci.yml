@@ -21,7 +21,7 @@ jobs:
       - name: Set up Node
         uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: '>=22.24.0 <23'
           # Astro needs a recent 22.x; the runner's cached Node can lag behind.
           check-latest: true
           cache: npm
